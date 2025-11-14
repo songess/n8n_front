@@ -15,7 +15,7 @@ export default function Home() {
     setMessage(null);
 
     try {
-      const response = await fetch('/api/trigger-n8n', {
+      const response = await fetch('https://primary-production-b57a.up.railway.app/webhook/3fcebfbe-3999-406e-b63f-be5d7c7af5e6', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
